@@ -2,6 +2,7 @@
 
 A machine learning-powered web application that predicts vehicle fuel efficiency (MPG) based on various vehicle specifications. Built with Streamlit and featuring an attractive, user-friendly interface.
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fuel-efficiency-predictor.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
